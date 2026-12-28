@@ -1,4 +1,4 @@
-```yaml
+
 name: LegacyLens CI
 
 on:
@@ -47,4 +47,3 @@ jobs:
 
       - name: TypeScript & Vite build
         run: npm run build
-```
